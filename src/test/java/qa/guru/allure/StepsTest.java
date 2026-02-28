@@ -2,7 +2,6 @@ package qa.guru.allure;
 
 import com.codeborne.selenide.Condition;
 import com.codeborne.selenide.logevents.SelenideLogger;
-import io.qameta.allure.Allure;
 import io.qameta.allure.selenide.AllureSelenide;
 import org.junit.jupiter.api.Test;
 
@@ -14,8 +13,8 @@ import static org.openqa.selenium.By.linkText;
 
 public class StepsTest {
 
-    private static final String REPOSITORY = "t5582871-svg/lesson-8-Allure-Reports.git";
-    private static final int ISSUE = 80;
+    private static final String REPOSITORY = "t5582871-svg/lesson-8-Allure-Reports";
+    private static final int ISSUE = 1;
 
     @Test
     public void testLambdaStep() {
